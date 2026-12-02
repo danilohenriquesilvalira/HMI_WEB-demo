@@ -1,0 +1,35 @@
+import{$r as e,Xr as t,Yr as n,ei as r,ii as i,ri as a,ti as o}from"./index-h7jRc6dQ.js";var s=class extends t{constructor(...e){super(...e),this.useCssColor=!1,this.icon=r`<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 0H6V24H18V0Z" fill="currentColor"/>
+<path d="M0 6H4V18H0V6Z" fill="currentColor"/>
+<path d="M20 6H24V18H20V6Z" fill="currentColor"/>
+<path d="M7 24V0H6V24H7Z" fill="currentColor"/>
+<path d="M17 0V24H18V0H17Z" fill="currentColor"/>
+<path d="M4 7H0V6H4V7Z" fill="currentColor"/>
+<path d="M0 17H4V18H0V17Z" fill="currentColor"/>
+<path d="M24 7H20V6H24V7Z" fill="currentColor"/>
+<path d="M20 17H24V18H20V17Z" fill="currentColor"/>
+</svg>
+`,this.iconCss=r`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 0H6V24H18V0Z" style="fill: var(--automation-connector-on-background-color)"/>
+<path d="M0 6H4V18H0V6Z" style="fill: var(--automation-connector-on-background-color)"/>
+<path d="M20 6H24V18H20V6Z" style="fill: var(--automation-connector-on-background-color)"/>
+<path d="M7 24V0H6V24H7Z" style="fill: var(--automation-connector-on-border-color)"/>
+<path d="M17 0V24H18V0H17Z" style="fill: var(--automation-connector-on-border-color)"/>
+<path d="M4 7H0V6H4V7Z" style="fill: var(--automation-connector-on-border-color)"/>
+<path d="M0 17H4V18H0V17Z" style="fill: var(--automation-connector-on-border-color)"/>
+<path d="M24 7H20V6H24V7Z" style="fill: var(--automation-connector-on-border-color)"/>
+<path d="M20 17H24V18H20V17Z" style="fill: var(--automation-connector-on-border-color)"/>
+</svg>
+`}render(){return e`
+      <div class="wrapper">${this.useCssColor?this.iconCss:this.icon}</div>
+    `}static{this.styles=o`
+    .wrapper {
+      height: 100%;
+      width: 100%;
+      line-height: 0;
+    }
+    .wrapper > * {
+      height: 100%;
+      width: 100%;
+    }
+  `}};a([n({type:Boolean})],s.prototype,`useCssColor`,void 0),s=a([i(`obi-duct-overlap`)],s);export{s as ObiDuctOverlap};

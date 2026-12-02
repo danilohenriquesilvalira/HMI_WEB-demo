@@ -1,0 +1,19 @@
+import{$r as e,Xr as t,Yr as n,ei as r,ii as i,ri as a,ti as o}from"./index-h7jRc6dQ.js";var s=class extends t{constructor(...e){super(...e),this.useCssColor=!1,this.icon=r`<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.3599 4H4.35986V20H12.3599V4ZM2.85986 2C2.58372 2 2.35986 2.22386 2.35986 2.5V21.5C2.35986 21.7761 2.58372 22 2.85986 22H21.8599C22.136 22 22.3599 21.7761 22.3599 21.5V2.5C22.3599 2.22386 22.136 2 21.8599 2H2.85986Z" fill="currentColor"/>
+</svg>
+`,this.iconCss=r`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.3599 4H4.35986V20H12.3599V4ZM2.85986 2C2.58372 2 2.35986 2.22386 2.35986 2.5V21.5C2.35986 21.7761 2.58372 22 2.85986 22H21.8599C22.136 22 22.3599 21.7761 22.3599 21.5V2.5C22.3599 2.22386 22.136 2 21.8599 2H2.85986Z" style="fill: var(--element-active-color)"/>
+</svg>
+`}render(){return e`
+      <div class="wrapper">${this.useCssColor?this.iconCss:this.icon}</div>
+    `}static{this.styles=o`
+    .wrapper {
+      height: 100%;
+      width: 100%;
+      line-height: 0;
+    }
+    .wrapper > * {
+      height: 100%;
+      width: 100%;
+    }
+  `}};a([n({type:Boolean})],s.prototype,`useCssColor`,void 0),s=a([i(`obi-pilot-onboard`)],s);export{s as ObiPilotOnboard};

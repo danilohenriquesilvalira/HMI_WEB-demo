@@ -1,1 +1,0 @@
-import{ai as e}from"./index-BM83JqvP.js";var t=e({stopPropagation:()=>n});function n(e){e.stopPropagation()}export{n,t};
