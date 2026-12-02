@@ -1,0 +1,85 @@
+import{$r as e,It as t,Yr as n,ii as r,ri as i}from"./index-CmsU_36H.js";import"./icon-diodes-01-off-CftSuOge.js";import"./icon-diodes-01-on-Ki78PfNl.js";import"./icon-diodes-02-off-B0HPPolt.js";import"./icon-diodes-02-on-B7tz-x4j.js";import"./icon-diodes-03-off-CSMGnUbN.js";import"./icon-diodes-03-on-DeloIQ6D.js";import"./icon-diodes-04-off-DJRNMrpi.js";import"./icon-diodes-04-on-vDHYMSFl.js";import"./icon-diodes-05-off-D9e3tfD5.js";import"./icon-diodes-05-on-Bs2ItQzL.js";import"./icon-diodes-06-off-CKHJotcY.js";import"./icon-diodes-06-on-DDZ7jZYO.js";var a=function(e){return e.diodes01=`diodes01`,e.diodes02=`diodes02`,e.diodes03=`diodes03`,e.diodes04=`diodes04`,e.diodes05=`diodes05`,e.diodes06=`diodes06`,e}({}),o=class extends t{constructor(...e){super(...e),this.alternativeIcon=`diodes01`}get icon(){switch(this.alternativeIcon){case`diodes02`:return this.turnedOn?e`<obi-diodes-02-on
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-02-on>
+            <obi-diodes-02-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-02-on>`:e`<obi-diodes-02-off
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-02-off>
+            <obi-diodes-02-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-02-off>`;case`diodes03`:return this.turnedOn?e`<obi-diodes-03-on
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-03-on>
+            <obi-diodes-03-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-03-on>`:e`<obi-diodes-03-off
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-03-off>
+            <obi-diodes-03-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-03-off>`;case`diodes04`:return this.turnedOn?e`<obi-diodes-04-on
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-04-on>
+            <obi-diodes-04-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-04-on>`:e`<obi-diodes-04-off
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-04-off>
+            <obi-diodes-04-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-04-off>`;case`diodes05`:return this.turnedOn?e`<obi-diodes-05-on
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-05-on>
+            <obi-diodes-05-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-05-on>`:e`<obi-diodes-05-off
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-05-off>
+            <obi-diodes-05-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-05-off>`;case`diodes06`:return this.turnedOn?e`<obi-diodes-06-on
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-06-on>
+            <obi-diodes-06-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-06-on>`:e`<obi-diodes-06-off
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-06-off>
+            <obi-diodes-06-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-06-off>`;default:return this.turnedOn?e`<obi-diodes-01-on
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-01-on>
+            <obi-diodes-01-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-01-on>`:e`<obi-diodes-01-off
+              usecsscolor
+              slot="icon"
+            ></obi-diodes-01-off>
+            <obi-diodes-01-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-diodes-01-off>`}}};i([n({type:String})],o.prototype,`alternativeIcon`,void 0),o=i([r(`obc-diodes`)],o);export{a as DiodesAlternativeIcon,o as ObcDiodes};

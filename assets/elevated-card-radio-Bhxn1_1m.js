@@ -1,0 +1,29 @@
+import{$r as e,Xr as t,Yr as n,ii as r,ri as i}from"./index-CmsU_36H.js";import{ObcElevatedCardPosition as a,ObcElevatedCardSize as o,ObcElevatedCardTag as s}from"./elevated-card-D8SnYjwv.js";import"./radio-BVYRDvAy.js";var c,l=class extends t{static{c=this}static{this.counter=0}constructor(){super(),this.position=a.Regular,this.size=o.SingleLine,this.graphicBorder=!1,this.border=!1,this.name=``,this.value=``,this.label=``,this.checked=!1,this.disabled=!1,this.required=!1,this.instanceId=`obc-elevated-card-radio-${c.counter++}`}createRenderRoot(){return this}render(){return e`
+      <obc-elevated-card
+        class="obc-elevated-card-radio"
+        .overrideTag=${s.Div}
+        .position=${this.position}
+        .size=${o.SingleLine}
+        ?graphicBorder=${this.graphicBorder}
+        ?border=${this.border}
+        @click=${this._handleCardClick}
+        hasLeadingIcon
+      >
+        <obc-radio
+          .name=${this.name}
+          inputId=${this.instanceId}
+          .value=${this.value}
+          ?checked=${this.checked}
+          ?disabled=${this.disabled}
+          ?required=${this.required}
+          @change=${this._handleRadioChange}
+          slot="leading-icon"
+        ></obc-radio>
+        <label
+          class="obc-elevated-card-radio__label"
+          for=${this.instanceId}
+          slot="label"
+          >${this.label}</label
+        >
+      </obc-elevated-card>
+    `}_handleCardClick(){this.renderRoot.querySelector(`input`)?.click()}_handleRadioChange(e){let t=e.target;this.checked=t.checked,this.dispatchEvent(new CustomEvent(`change`,{detail:{value:t.value}}))}};i([n({type:String})],l.prototype,`position`,void 0),i([n({type:String})],l.prototype,`size`,void 0),i([n({type:Boolean})],l.prototype,`graphicBorder`,void 0),i([n({type:Boolean})],l.prototype,`border`,void 0),i([n({type:String})],l.prototype,`name`,void 0),i([n({type:String})],l.prototype,`value`,void 0),i([n({type:String})],l.prototype,`label`,void 0),i([n({type:Boolean})],l.prototype,`checked`,void 0),i([n({type:Boolean})],l.prototype,`disabled`,void 0),i([n({type:Boolean})],l.prototype,`required`,void 0),l=c=i([r(`obc-elevated-card-radio`)],l);export{l as ObcElevatedCardRadio};

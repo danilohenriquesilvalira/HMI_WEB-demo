@@ -1,0 +1,71 @@
+import{$r as e,It as t,Yr as n,ii as r,ri as i}from"./index-CmsU_36H.js";import"./icon-sources-01-off-B58H7Luw.js";import"./icon-sources-01-on-CaAFR12O.js";import"./icon-sources-02-off-T_cj3Orp.js";import"./icon-sources-02-on-DuM_r5hl.js";import"./icon-sources-03-off-quneDvi4.js";import"./icon-sources-03-on-DC3AR4jc.js";import"./icon-sources-04-off-B0CcRtw5.js";import"./icon-sources-04-on-CVO3KF13.js";import"./icon-sources-05-off-VVIDvh3D.js";import"./icon-sources-05-on-Dmxd_TjU.js";var a=function(e){return e.sources01=`sources01`,e.sources02=`sources02`,e.sources03=`sources03`,e.sources04=`sources04`,e.sources05=`sources05`,e}({}),o=class extends t{constructor(...e){super(...e),this.alternativeIcon=`sources01`}get icon(){switch(this.alternativeIcon){case`sources02`:return this.turnedOn?e`<obi-sources-02-on
+              usecsscolor
+              slot="icon"
+            ></obi-sources-02-on>
+            <obi-sources-02-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-02-on>`:e`<obi-sources-02-off
+              usecsscolor
+              slot="icon"
+            ></obi-sources-02-off>
+            <obi-sources-02-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-02-off>`;case`sources03`:return this.turnedOn?e`<obi-sources-03-on
+              usecsscolor
+              slot="icon"
+            ></obi-sources-03-on>
+            <obi-sources-03-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-03-on>`:e`<obi-sources-03-off
+              usecsscolor
+              slot="icon"
+            ></obi-sources-03-off>
+            <obi-sources-03-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-03-off>`;case`sources04`:return this.turnedOn?e`<obi-sources-04-on
+              usecsscolor
+              slot="icon"
+            ></obi-sources-04-on>
+            <obi-sources-04-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-04-on>`:e`<obi-sources-04-off
+              usecsscolor
+              slot="icon"
+            ></obi-sources-04-off>
+            <obi-sources-04-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-04-off>`;case`sources05`:return this.turnedOn?e`<obi-sources-05-on
+              usecsscolor
+              slot="icon"
+            ></obi-sources-05-on>
+            <obi-sources-05-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-05-on>`:e`<obi-sources-05-off
+              usecsscolor
+              slot="icon"
+            ></obi-sources-05-off>
+            <obi-sources-05-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-05-off>`;default:return this.turnedOn?e`<obi-sources-01-on
+              usecsscolor
+              slot="icon"
+            ></obi-sources-01-on>
+            <obi-sources-01-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-01-on>`:e`<obi-sources-01-off
+              usecsscolor
+              slot="icon"
+            ></obi-sources-01-off>
+            <obi-sources-01-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-sources-01-off>`}}};i([n({type:String})],o.prototype,`alternativeIcon`,void 0),o=i([r(`obc-source`)],o);export{o as ObcSource,a as SourceAlternativeIcon};

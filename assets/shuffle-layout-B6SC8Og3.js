@@ -1,1 +1,0 @@
-import{ai as e,mr as t}from"./index-ChT0uVmO.js";var n=e({clampPosition:()=>r,shuffleSlotCount:()=>i,shuffleWindowOffset:()=>a});function r(e,n){return t(Number.isNaN(n)?0:Math.round(n),0,e-1)}function i(e){return 2*e-1}function a(e,t){return e-1-r(e,t)}export{n as i,i as n,a as r,r as t};
