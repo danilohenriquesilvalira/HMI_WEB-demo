@@ -1,0 +1,66 @@
+import{$r as e,Xr as t,Yr as n,ai as r,mr as i,ni as a,ri as o,ti as s}from"./index-thUkKZhw.js";import{r as c}from"./poi-button-CZsJl3CD.js";import{a as l,i as u,n as d,r as f,t as p}from"./poi-BFFsxE5W.js";var m=s`* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:host {
+  display: inline-block;
+  position: absolute;
+  left: 0;
+  translate: var(--obc-poi-data-x, 0px) 0;
+}
+
+:host([data-x-moving]) {
+  will-change: translate;
+}
+
+obc-poi {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+`,h=r({PoiBase:()=>x,PoiBaseValue:()=>f,PoiBaseVisualRectPreference:()=>l,X_FILTER_CUTOFF_HZ:()=>16,Y_FILTER_CUTOFF_HZ:()=>16});function g(e){for(let t of Array.from(e.childNodes))t.nodeType===Node.TEXT_NODE&&(t.textContent??``).trim()===``&&t.remove()}var _=.1,v=120,y=new Set(Object.values(d)),b=new Set(Object.values(p)),x=class extends t{constructor(...e){super(...e),this._buttonOffsetX=0,this._targetOffsetX=0,this.type=d.Line,this.value=f.Unchecked,this.state=p.Enabled,this.selected=!1,this.buttonType=c.Button,this.overlapOpaque=!1,this.data=[],this.hasHeader=!1,this.headerContent=``,this.hasPointer=!1,this.pointerType=null,this.pointerState=null,this.relativeDirection=0,this.x=0,this.y=192,this.buttonY=0,this.xFilterCutoffHz=16,this.yFilterCutoffHz=16,this.fixedTarget=!1,this.boxWidth=null,this.boxHeight=null,this.outsideAngle=315,this.animatePosition=!1,this.filteredX=0,this.xFilterTarget=0,this.xFilterInitialized=!1,this.lastXFilterTimestampMs=0,this.xFilterRaf=0,this.xMovingHintTimeout=null,this.filteredY=0,this.yFilterTarget=0,this.yFilterInitialized=!1,this.lastYFilterTimestampMs=0,this.yFilterRaf=0,this.stepXFilter=e=>{if(this.xFilterRaf=0,!this.isConnected||!this.xFilterInitialized)return;let t=this.lastXFilterTimestampMs>0?i((e-this.lastXFilterTimestampMs)/1e3,1/120,.25):1/60;this.lastXFilterTimestampMs=e;let n=this.resolvedXFilterCutoffHz,r=n<=0?1:1-Math.exp(-2*Math.PI*n*t),a=this.xFilterTarget-this.filteredX,o=Math.abs(a)<=_?this.xFilterTarget:this.filteredX+a*r,s=Math.abs(o-this.filteredX)>1e-6;this.filteredX=o,s&&(this.style.setProperty(`--obc-poi-data-x`,`${this.filteredX}px`),this.dispatchLayoutChange()),Math.abs(this.xFilterTarget-this.filteredX)<=_?(this.filteredX=this.xFilterTarget,this.style.setProperty(`--obc-poi-data-x`,`${this.filteredX}px`),this.lastXFilterTimestampMs=0,this.markXMoving()):(this.markXMoving(),this.xFilterRaf=requestAnimationFrame(this.stepXFilter))},this.stepYFilter=e=>{if(this.yFilterRaf=0,!this.isConnected||!this.yFilterInitialized)return;let t=this.lastYFilterTimestampMs>0?i((e-this.lastYFilterTimestampMs)/1e3,1/120,.25):1/60;this.lastYFilterTimestampMs=e;let n=this.resolvedYFilterCutoffHz,r=n<=0?1:1-Math.exp(-2*Math.PI*n*t),a=this.yFilterTarget-this.filteredY,o=Math.abs(a)<=_?this.yFilterTarget:this.filteredY+a*r,s=Math.abs(o-this.filteredY)>1e-6;this.filteredY=o,s&&this.applyFilteredY(),Math.abs(this.yFilterTarget-this.filteredY)<=_?(this.filteredY=this.yFilterTarget,this.applyFilteredY(),this.lastYFilterTimestampMs=0):this.yFilterRaf=requestAnimationFrame(this.stepYFilter)}}connectedCallback(){g(this),super.connectedCallback(),this.setAttribute(u,``),this.setupHeaderObserver()}get buttonOffsetX(){return this._buttonOffsetX}set buttonOffsetX(e){let t=Number.isFinite(e)?e:0,n=this._buttonOffsetX;n!==t&&(this._buttonOffsetX=t,this.requestUpdate(`buttonOffsetX`,n))}get targetOffsetX(){return this._targetOffsetX}set targetOffsetX(e){let t=Number.isFinite(e)?e:0,n=this._targetOffsetX;n!==t&&(this._targetOffsetX=t,this.requestUpdate(`targetOffsetX`,n))}get resolvedXFilterCutoffHz(){return Number.isFinite(this.xFilterCutoffHz)?this.xFilterCutoffHz:16}get resolvedYFilterCutoffHz(){return Number.isFinite(this.yFilterCutoffHz)?this.yFilterCutoffHz:16}dispatchLayoutChange(){this.dispatchEvent(new CustomEvent(`obc-poi-data-layout-change`,{bubbles:!0,composed:!0}))}syncXFilterTarget(e){this.xFilterTarget=e,this.xFilterInitialized?this.resolvedXFilterCutoffHz<=0||Math.abs(e-this.filteredX)<=_?(this.filteredX=this.xFilterTarget,this.style.setProperty(`--obc-poi-data-x`,`${this.filteredX}px`),this.xFilterRaf&&=(cancelAnimationFrame(this.xFilterRaf),0),this.lastXFilterTimestampMs=0,this.markXMoving()):this.xFilterRaf||=(this.lastXFilterTimestampMs=0,this.markXMoving(),requestAnimationFrame(this.stepXFilter)):(this.xFilterInitialized=!0,this.filteredX=e,this.style.setProperty(`--obc-poi-data-x`,`${this.filteredX}px`),this.markXMoving())}applyFilteredY(){this.requestUpdate(),this.updatePosition(),this.dispatchLayoutChange()}syncYFilterTarget(e){this.yFilterTarget=e,this.yFilterInitialized?this.resolvedYFilterCutoffHz<=0||Math.abs(e-this.filteredY)<=_?(this.filteredY=this.yFilterTarget,this.applyFilteredY(),this.yFilterRaf&&=(cancelAnimationFrame(this.yFilterRaf),0),this.lastYFilterTimestampMs=0):this.yFilterRaf||=(this.lastYFilterTimestampMs=0,requestAnimationFrame(this.stepYFilter)):(this.yFilterInitialized=!0,this.filteredY=e)}markXMoving(){this.setAttribute(`data-x-moving`,`true`),this.xMovingHintTimeout!==null&&window.clearTimeout(this.xMovingHintTimeout),this.xMovingHintTimeout=window.setTimeout(()=>{this.removeAttribute(`data-x-moving`),this.xMovingHintTimeout=null},v)}disconnectedCallback(){super.disconnectedCallback(),this.headerObserver?.disconnect(),this.headerObserver=void 0,this.xFilterRaf&&=(cancelAnimationFrame(this.xFilterRaf),0),this.lastXFilterTimestampMs=0,this.yFilterRaf&&=(cancelAnimationFrame(this.yFilterRaf),0),this.lastYFilterTimestampMs=0,this.xMovingHintTimeout!==null&&(window.clearTimeout(this.xMovingHintTimeout),this.xMovingHintTimeout=null)}setupHeaderObserver(){this.headerObserver?.disconnect(),this.headerObserver=new MutationObserver(e=>{for(let t of e)if(t.type===`childList`||t.type===`attributes`&&t.target instanceof HTMLElement&&t.target.getAttribute(`slot`)===`header`){this.syncHeaderContent();return}}),this.headerObserver.observe(this,{childList:!0,attributes:!0,attributeFilter:[`slot`]})}updated(e){e.has(`x`)&&this.syncXFilterTarget(Number.isFinite(this.x)?this.x:0),e.has(`y`)&&this.syncYFilterTarget(Number.isFinite(this.y)?this.y:0),(e.has(`buttonY`)||e.has(`y`)||e.has(`fixedTarget`)||e.has(`selected`)||e.has(`type`))&&(this.updatePosition(),this.syncInnerPoiLayout()),(e.has(`x`)||e.has(`buttonY`)||e.has(`y`)||e.has(`buttonOffsetX`)||e.has(`targetOffsetX`)||e.has(`fixedTarget`)||e.has(`selected`)||e.has(`type`))&&this.dispatchLayoutChange(),this.syncHeaderContent()}firstUpdated(e){this.syncHeaderContent()}updatePosition(){this.fixedTarget&&Number.isFinite(this.resolvedButtonY)?this.style.top=`${this.resolvedButtonY-this.resolvedTargetY}px`:this.style.removeProperty(`top`)}get selectedVerticalOffset(){if(!this.selected)return 0;let e=getComputedStyle(this).getPropertyValue(`--obc-poi-target-selected-vertical-offset`),t=Number.parseFloat(e);return Number.isFinite(t)?t:0}get resolvedPoiType(){return y.has(this.type)?this.type:d.Line}get resolvedPoiState(){return b.has(this.state)?this.state:p.Enabled}getVisualNodes(){return this.queryVisualNodes(`obc-poi`,`obc-poi-button`)}queryVisualNodes(e,t){let n=this.shadowRoot?.querySelector(e),r=this.shadowRoot?.querySelector(t)??n?.shadowRoot?.querySelector(t),i=r?.shadowRoot??null,a=i?.querySelector(`.button-wrapper`);return{poi:n,button:r,wrapper:i?.querySelector(`.wrapper`),buttonWrapper:a}}getInnerPoi(){return this.shadowRoot?.querySelector(`obc-poi`)}syncInnerPoiLayout(){let e=this.getInnerPoi();e&&(e.buttonOffsetX=this._buttonOffsetX,e.targetOffsetX=this._targetOffsetX),e?.requestUpdate?.(),e?.refreshProjectionLayout?.()}refreshProjectionLayout(e=0){this.getInnerPoi()?.refreshProjectionLayout?.(e),this.dispatchLayoutChange()}setRuntimeHorizontalOffsets(e,t=this._targetOffsetX){let n=Number.isFinite(e)?e:0,r=Number.isFinite(t)?t:0,i=this._buttonOffsetX,a=this._targetOffsetX,o=this._buttonOffsetX!==n,s=this._targetOffsetX!==r;if(!o&&!s)return;this._buttonOffsetX=n,this._targetOffsetX=r;let c=this.getInnerPoi();c?(c.buttonOffsetX=n,c.targetOffsetX=r):(o&&this.requestUpdate(`buttonOffsetX`,i),s&&this.requestUpdate(`targetOffsetX`,a))}getVisualRect(e=l.Largest){let{poi:t,button:n,wrapper:r,buttonWrapper:i}=this.getVisualNodes(),a=[r,i,n,t].filter(e=>!!e);return e===l.Group?(r?.classList.contains(`has-data`)??!1?r?.getBoundingClientRect():null)??i?.getBoundingClientRect()??r?.getBoundingClientRect()??n?.getBoundingClientRect()??t?.getBoundingClientRect()??this.getBoundingClientRect():e===l.Anchor?i?.getBoundingClientRect()??n?.getBoundingClientRect()??r?.getBoundingClientRect()??t?.getBoundingClientRect()??this.getBoundingClientRect():e===l.Size?r?.getBoundingClientRect()??i?.getBoundingClientRect()??n?.getBoundingClientRect()??t?.getBoundingClientRect()??this.getBoundingClientRect():a.length===0?this.getBoundingClientRect():a.map(e=>e.getBoundingClientRect()).reduce((e,t)=>t.height>e.height?t:e)}getVisualElement(e=l.Size){let{poi:t,button:n,wrapper:r,buttonWrapper:i}=this.getVisualNodes();return e===l.Group?(r?.classList.contains(`has-data`)??!1?r:null)??i??r??n??t??this:e===l.Anchor?i??n??r??t??this:r??i??n??t??this}getPointerElement(){let{poi:e}=this.getVisualNodes();return e?.shadowRoot?.querySelector(`obc-poi-pointer.pointer`)??null}get resolvedTargetY(){return this.yFilterInitialized?this.filteredY:Number.isFinite(this.y)?this.y:0}get resolvedButtonY(){return typeof this.buttonY==`number`&&Number.isFinite(this.buttonY)?this.buttonY:0}get effectiveLocalButtonY(){return this.resolvedButtonY-this.selectedVerticalOffset}renderButtonSlot(){return e`
+      <obc-poi-button
+        slot="button"
+        exportparts="icon"
+        .relativeDirection=${this.relativeDirection}
+        .selected=${this.selected}
+        .hasHeader=${this.hasHeader}
+        .headerContent=${this.headerContent}
+        .state=${this.resolvedPoiState}
+        .value=${this.value}
+        .overlapOpaque=${this.overlapOpaque}
+        .type=${this.buttonType}
+        .data=${this.data}
+      >
+        <slot></slot>
+        <slot name="header" slot="header"></slot>
+      </obc-poi-button>
+    `}syncHeaderContent(){this.hasHeader||Array.from(this.children).some(e=>e instanceof HTMLElement&&e.getAttribute(`slot`)===`header`)&&this.closest(`obc-poi-layer-stack`)===null&&(this.hasHeader=!0)}render(){return e`
+      <obc-poi
+        .type=${this.resolvedPoiType}
+        .value=${this.value}
+        .state=${this.resolvedPoiState}
+        .x=${0}
+        .y=${this.resolvedTargetY}
+        .buttonY=${this.effectiveLocalButtonY}
+        .fixedTarget=${!1}
+        .outsideAngle=${this.outsideAngle}
+        .hasPointer=${this.hasPointer}
+        .hasHeader=${this.hasHeader}
+        .headerContent=${this.headerContent}
+        .animatePosition=${this.animatePosition}
+        .relativeDirection=${this.relativeDirection}
+        .buttonType=${this.buttonType}
+        .overlapOpaque=${this.overlapOpaque}
+        .pointerType=${this.pointerType}
+        .pointerState=${this.pointerState}
+        .selected=${this.selected}
+        .data=${this.data}
+        .buttonOffsetX=${this.buttonOffsetX}
+        .targetOffsetX=${this.targetOffsetX}
+        .boxWidth=${this.boxWidth}
+        .boxHeight=${this.boxHeight}
+      >
+        ${this.renderButtonSlot()}
+      </obc-poi>
+    `}static{this.styles=[a(m)]}};o([n({type:String})],x.prototype,`type`,void 0),o([n({type:String})],x.prototype,`value`,void 0),o([n({type:String})],x.prototype,`state`,void 0),o([n({type:Boolean})],x.prototype,`selected`,void 0),o([n({type:String,attribute:`button-type`})],x.prototype,`buttonType`,void 0),o([n({type:Boolean,attribute:`overlap-opaque`})],x.prototype,`overlapOpaque`,void 0),o([n({type:Array,attribute:!1})],x.prototype,`data`,void 0),o([n({type:Boolean,attribute:`has-header`})],x.prototype,`hasHeader`,void 0),o([n({type:String,attribute:`header-content`})],x.prototype,`headerContent`,void 0),o([n({type:Boolean})],x.prototype,`hasPointer`,void 0),o([n({type:String,attribute:`pointer-type`})],x.prototype,`pointerType`,void 0),o([n({type:String,attribute:`pointer-state`})],x.prototype,`pointerState`,void 0),o([n({type:Number})],x.prototype,`relativeDirection`,void 0),o([n({type:Number})],x.prototype,`x`,void 0),o([n({type:Number})],x.prototype,`y`,void 0),o([n({type:Number,attribute:`button-y`})],x.prototype,`buttonY`,void 0),o([n({type:Number,attribute:`x-filter-cutoff-hz`})],x.prototype,`xFilterCutoffHz`,void 0),o([n({type:Number,attribute:`y-filter-cutoff-hz`})],x.prototype,`yFilterCutoffHz`,void 0),o([n({type:Boolean,attribute:`fixed-target`})],x.prototype,`fixedTarget`,void 0),o([n({type:Number,attribute:`box-width`})],x.prototype,`boxWidth`,void 0),o([n({type:Number,attribute:`box-height`})],x.prototype,`boxHeight`,void 0),o([n({type:Number,attribute:`outside-angle`})],x.prototype,`outsideAngle`,void 0),o([n({type:Boolean,attribute:`animate-position`})],x.prototype,`animatePosition`,void 0),o([n({type:Number,attribute:`button-offset-x`})],x.prototype,`buttonOffsetX`,null),o([n({type:Number,attribute:`target-offset-x`})],x.prototype,`targetOffsetX`,null);export{h as n,x as t};

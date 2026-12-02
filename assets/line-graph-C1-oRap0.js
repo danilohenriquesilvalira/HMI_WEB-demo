@@ -1,1 +1,0 @@
-import{ii as e,ri as t,x as n}from"./index-CmsU_36H.js";var r=class extends n{shouldApplyFill(){return!1}getFillMode(){}shouldStack(){return!1}};r=t([e(`obc-line-graph`)],r);export{r as ObcLineGraph};

@@ -1,1 +1,0 @@
-import{Hn as e,Lr as t,Un as n,Vn as r}from"./index-CmsU_36H.js";var i={alertFrameType:{options:Object.values(n),control:{type:`radio`}},alertFrameThickness:{options:Object.values(e),control:{type:`radio`}},alertFrameStatus:{options:Object.values(t),control:{type:`radio`}},alertFrameMode:{options:Object.values(r),control:{type:`radio`}}};export{i as argTypesAlertFrame};

@@ -1,1 +1,0 @@
-import{PropellerImage as e}from"./propeller-H0ysbmn2.js";var t=Object.values(e);export{t as topPropellers};

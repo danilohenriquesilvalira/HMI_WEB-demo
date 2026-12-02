@@ -1,0 +1,1 @@
+import{ai as e}from"./index-thUkKZhw.js";var t=e({stopPropagation:()=>n});function n(e){e.stopPropagation()}export{n,t};
