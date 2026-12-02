@@ -1,0 +1,1 @@
+import{Bn as e}from"./index-BM83JqvP.js";import{a as t,n,r,t as i}from"./course-arrows-C0fI2CAF.js";var a=function(e){return e.HDG=`HDG`,e.COG=`COG`,e}({});function o(a,o,s=e.regular){return a===`HDG`?t(n.needle,o,s):a===`COG`?r(i.needle,o,s):[]}export{a as ArrowStyle,o as arrow};

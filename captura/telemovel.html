@@ -1,0 +1,11 @@
+<!doctype html>
+<!-- Ferramenta de apresentação: mostra a app num "telemóvel" de 390×844 (iPhone) para capturar a imagem.
+     Uso: /captura/telemovel.html?p=mixer%3Fabrir%3DM40   (p = página e parâmetros da app) -->
+<html><head><meta charset="utf-8"><title>Captura telemóvel</title></head>
+<body style="margin:0;background:#fff">
+<iframe id="f" style="border:0;width:390px;height:844px;display:block"></iframe>
+<script>
+  const p = new URLSearchParams(location.search).get('p') || 'mixer';
+  document.getElementById('f').src = '../#' + p; // relativo: funciona no dev e no GitHub Pages
+</script>
+</body></html>

@@ -1,0 +1,1 @@
+function e(e){let t=null;return e.map(e=>t!==null&&e.level>t||(t=e.expandable&&!e.expanded?e.level:null,!1))}export{e as computeHiddenRows};

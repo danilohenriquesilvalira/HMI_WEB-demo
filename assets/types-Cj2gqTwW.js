@@ -1,0 +1,1 @@
+var e=function(e){return e.None=`none`,e.Caution=`caution`,e.Warning=`warning`,e.Alarm=`alarm`,e.LevelCritical=`level-critical`,e.LevelHigh=`level-high`,e.LevelMedium=`level-medium`,e.LevelLow=`level-low`,e.LevelDiagnostic=`level-diagnostic`,e}({});export{e as ObcArAlertType};

@@ -1,0 +1,1 @@
+var e=`en`,t=[`es-419`,`fi-FI`],n=[`en`,`es-419`,`fi-FI`];export{n as allLocales,e as sourceLocale,t as targetLocales};
