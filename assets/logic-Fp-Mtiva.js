@@ -1,0 +1,85 @@
+import{$r as e,It as t,Yr as n,ii as r,ri as i}from"./index-BEPnIv44.js";import"./icon-logic-01-off-DOoS5b_G.js";import"./icon-logic-01-on-BBs3Gs4W.js";import"./icon-logic-02-off-otmWReoF.js";import"./icon-logic-02-on-C4KpDc0s.js";import"./icon-logic-03-off-BwSujVet.js";import"./icon-logic-03-on-BkueuinP.js";import"./icon-logic-04-off-B_IfMEvd.js";import"./icon-logic-04-on-CsG3HLwF.js";import"./icon-logic-05-off-CBKaNkmR.js";import"./icon-logic-05-on-CirvmP1c.js";import"./icon-logic-06-off-Jp2mgF1V.js";import"./icon-logic-06-on-hum-mzg1.js";var a=function(e){return e.logic01=`logic01`,e.logic02=`logic02`,e.logic03=`logic03`,e.logic04=`logic04`,e.logic05=`logic05`,e.logic06=`logic06`,e}({}),o=class extends t{constructor(...e){super(...e),this.alternativeIcon=`logic01`}get icon(){switch(this.alternativeIcon){case`logic02`:return this.turnedOn?e`<obi-logic-02-on
+              usecsscolor
+              slot="icon"
+            ></obi-logic-02-on>
+            <obi-logic-02-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-02-on>`:e`<obi-logic-02-off
+              usecsscolor
+              slot="icon"
+            ></obi-logic-02-off>
+            <obi-logic-02-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-02-off>`;case`logic03`:return this.turnedOn?e`<obi-logic-03-on
+              usecsscolor
+              slot="icon"
+            ></obi-logic-03-on>
+            <obi-logic-03-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-03-on>`:e`<obi-logic-03-off
+              usecsscolor
+              slot="icon"
+            ></obi-logic-03-off>
+            <obi-logic-03-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-03-off>`;case`logic04`:return this.turnedOn?e`<obi-logic-04-on
+              usecsscolor
+              slot="icon"
+            ></obi-logic-04-on>
+            <obi-logic-04-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-04-on>`:e`<obi-logic-04-off
+              usecsscolor
+              slot="icon"
+            ></obi-logic-04-off>
+            <obi-logic-04-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-04-off>`;case`logic05`:return this.turnedOn?e`<obi-logic-05-on
+              usecsscolor
+              slot="icon"
+            ></obi-logic-05-on>
+            <obi-logic-05-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-05-on>`:e`<obi-logic-05-off
+              usecsscolor
+              slot="icon"
+            ></obi-logic-05-off>
+            <obi-logic-05-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-05-off>`;case`logic06`:return this.turnedOn?e`<obi-logic-06-on
+              usecsscolor
+              slot="icon"
+            ></obi-logic-06-on>
+            <obi-logic-06-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-06-on>`:e`<obi-logic-06-off
+              usecsscolor
+              slot="icon"
+            ></obi-logic-06-off>
+            <obi-logic-06-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-06-off>`;default:return this.turnedOn?e`<obi-logic-01-on
+              usecsscolor
+              slot="icon"
+            ></obi-logic-01-on>
+            <obi-logic-01-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-01-on>`:e`<obi-logic-01-off
+              usecsscolor
+              slot="icon"
+            ></obi-logic-01-off>
+            <obi-logic-01-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-logic-01-off>`}}};i([n({type:String})],o.prototype,`alternativeIcon`,void 0),o=i([r(`obc-logic`)],o);export{a as LogicAlternativeIcon,o as ObcLogic};

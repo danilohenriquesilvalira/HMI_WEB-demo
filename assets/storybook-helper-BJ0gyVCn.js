@@ -1,1 +1,0 @@
-import{PropellerImage as e}from"./propeller-BlmArnaX.js";var t=Object.values(e);export{t as topPropellers};

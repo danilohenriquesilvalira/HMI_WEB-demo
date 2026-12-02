@@ -1,1 +1,0 @@
-import{targetLocales as e}from"./locale-codes-S7XH1DC4.js";import{es_419_exports as t}from"./es-419-DDA9kBtx.js";import{fi_FI_exports as n}from"./fi-FI-mjR8vr2Q.js";import{Mr as r}from"./index-thUkKZhw.js";var i=new Map([[`es-419`,t],[`fi-FI`,n]]),{getLocale:a,setLocale:o}=r({sourceLocale:`en`,targetLocales:e,loadLocale:async e=>i.get(e)});export{a as getLocale,o as setLocale};

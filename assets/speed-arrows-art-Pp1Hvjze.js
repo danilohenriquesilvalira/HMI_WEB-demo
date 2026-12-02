@@ -1,3 +1,0 @@
-import{ai as e,ei as t}from"./index-thUkKZhw.js";var n=e({CHEVRON_PATHS:()=>r,renderChevronBand:()=>i}),r=[`M48.0004 56L76.0004 72L76.0004 88L48.0004 72L20 88L20.0004 72L48.0004 56Z`,`M76.0004 48L48.0004 32L20.0004 48L20 64L48.0004 48L76.0004 64L76.0004 48Z`,`M76.0004 24L48.0004 8L20.0004 24L20 40L48.0004 24L76.0004 40L76.0004 24Z`];function i(e,n,r){return t`
-<path d=${e} fill=${n}/>
-<path d=${e} vector-effect="non-scaling-stroke" stroke=${r} stroke-linecap="square"/>`}export{i as n,n as r,r as t};

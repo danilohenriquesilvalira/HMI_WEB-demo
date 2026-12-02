@@ -1,0 +1,1 @@
+import{ii as e,ri as t}from"./index-BEPnIv44.js";import{ObiTimer as n}from"./icon-timer-djJD_zhm.js";var r=class extends n{};r=t([e(`obi-timer-google`)],r);export{r as ObiTimerGoogle};

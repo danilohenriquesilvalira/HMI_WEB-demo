@@ -1,1 +1,0 @@
-import{Tt as e,ai as t,ei as n}from"./index-thUkKZhw.js";var r=t({singleSidedTickmark:()=>i});function i(t,r,i){if(r>=100)return null;let a=e(i),o=-r*t/100-2;return n`<line x1="12" x2="32" y1=${o}  y2=${o} stroke=${a} stroke-width="1" vector-effect="non-scaling-stroke"/>`}export{r as n,i as t};

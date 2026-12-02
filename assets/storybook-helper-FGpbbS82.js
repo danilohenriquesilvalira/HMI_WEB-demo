@@ -1,0 +1,1 @@
+import{PropellerImage as e}from"./propeller-BlddyxJA.js";var t=Object.values(e);export{t as topPropellers};

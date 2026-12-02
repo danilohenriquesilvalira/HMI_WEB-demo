@@ -1,0 +1,21 @@
+import{$r as e,Xr as t,Yr as n,ei as r,ii as i,ri as a,ti as o}from"./index-BEPnIv44.js";var s=class extends t{constructor(...e){super(...e),this.useCssColor=!1,this.icon=r`<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.2428 2.09976L17.657 0.685547L23.3138 6.3424L21.8996 7.75661L16.2428 2.09976Z" fill="currentColor"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14.5861 7.9996L18.3641 4.22168L19.7783 5.63589L17.4146 7.9996H20V10.9996H23V12.9996H20V15.9996H9.41457L4.22192 21.1922L2.80771 19.778L6.58614 15.9996H4V12.9996H1V10.9996H4V7.9996H14.5861ZM12.5861 9.9996H6V13.9996H8.58614L12.5861 9.9996ZM11.4146 13.9996H18V9.9996H15.4146L11.4146 13.9996Z" fill="currentColor"/>
+</svg>
+`,this.iconCss=r`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.2428 2.09976L17.657 0.685547L23.3138 6.3424L21.8996 7.75661L16.2428 2.09976Z" style="fill: var(--automation-symbol-static-background-color)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14.5861 7.9996L18.3641 4.22168L19.7783 5.63589L17.4146 7.9996H20V10.9996H23V12.9996H20V15.9996H9.41457L4.22192 21.1922L2.80771 19.778L6.58614 15.9996H4V12.9996H1V10.9996H4V7.9996H14.5861ZM12.5861 9.9996H6V13.9996H8.58614L12.5861 9.9996ZM11.4146 13.9996H18V9.9996H15.4146L11.4146 13.9996Z" style="fill: var(--automation-symbol-static-background-color)"/>
+</svg>
+`}render(){return e`
+      <div class="wrapper">${this.useCssColor?this.iconCss:this.icon}</div>
+    `}static{this.styles=o`
+    .wrapper {
+      height: 100%;
+      width: 100%;
+      line-height: 0;
+    }
+    .wrapper > * {
+      height: 100%;
+      width: 100%;
+    }
+  `}};a([n({type:Boolean})],s.prototype,`useCssColor`,void 0),s=a([i(`obi-resistor-4`)],s);export{s as ObiResistor4};

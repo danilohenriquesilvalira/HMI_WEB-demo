@@ -1,0 +1,71 @@
+import{$r as e,It as t,Yr as n,ii as r,ri as i}from"./index-BEPnIv44.js";import"./icon-resistor-1-off-BaO6ub7q.js";import"./icon-resistor-1-on-CPmWDsW0.js";import"./icon-resistor-2-off-BuiYoryV.js";import"./icon-resistor-2-on-Dx5jd2S8.js";import"./icon-resistor-3-off-BIVtckiJ.js";import"./icon-resistor-3-on-B9zfOidI.js";import"./icon-resistor-4-off-sN60W94G.js";import"./icon-resistor-4-on-BHF79Mfj.js";import"./icon-resistor-5-off-BeL7FuzR.js";import"./icon-resistor-5-on-Cy3D9tJa.js";var a=function(e){return e.resistor1=`resistor1`,e.resistor2=`resistor2`,e.resistor3=`resistor3`,e.resistor4=`resistor4`,e.resistor5=`resistor5`,e}({}),o=class extends t{constructor(...e){super(...e),this.alternativeIcon=`resistor1`}get icon(){switch(this.alternativeIcon){case`resistor2`:return this.turnedOn?e`<obi-resistor-2-on
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-2-on>
+            <obi-resistor-2-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-2-on>`:e`<obi-resistor-2-off
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-2-off>
+            <obi-resistor-2-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-2-off>`;case`resistor3`:return this.turnedOn?e`<obi-resistor-3-on
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-3-on>
+            <obi-resistor-3-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-3-on>`:e`<obi-resistor-3-off
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-3-off>
+            <obi-resistor-3-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-3-off>`;case`resistor4`:return this.turnedOn?e`<obi-resistor-4-on
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-4-on>
+            <obi-resistor-4-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-4-on>`:e`<obi-resistor-4-off
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-4-off>
+            <obi-resistor-4-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-4-off>`;case`resistor5`:return this.turnedOn?e`<obi-resistor-5-on
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-5-on>
+            <obi-resistor-5-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-5-on>`:e`<obi-resistor-5-off
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-5-off>
+            <obi-resistor-5-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-5-off>`;default:return this.turnedOn?e`<obi-resistor-1-on
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-1-on>
+            <obi-resistor-1-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-1-on>`:e`<obi-resistor-1-off
+              usecsscolor
+              slot="icon"
+            ></obi-resistor-1-off>
+            <obi-resistor-1-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-resistor-1-off>`}}};i([n({type:String})],o.prototype,`alternativeIcon`,void 0),o=i([r(`obc-resistor`)],o);export{o as ObcResistor,a as ResistorAlternativeIcon};

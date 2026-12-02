@@ -1,0 +1,1 @@
+import{ii as e,ri as t}from"./index-BEPnIv44.js";import{ObiLogOpen as n}from"./icon-log-open-Dl2aqSJm.js";var r=class extends n{};r=t([e(`obi-log-open-google`)],r);export{r as ObiLogOpenGoogle};

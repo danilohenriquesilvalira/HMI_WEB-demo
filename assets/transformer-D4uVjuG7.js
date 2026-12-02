@@ -1,0 +1,29 @@
+import{$r as e,It as t,Yr as n,ii as r,ri as i}from"./index-BEPnIv44.js";import"./icon-transformer-01-off-BssPCz5o.js";import"./icon-transformer-01-on-fMN9jldr.js";import"./icon-transformer-02-off-cUUwK80W.js";import"./icon-transformer-02-on-9vkh7H-4.js";var a=function(e){return e.transformer01=`transformer01`,e.transformer02=`transformer02`,e}({}),o=class extends t{constructor(...e){super(...e),this.alternativeIcon=`transformer01`}get icon(){return this.alternativeIcon===`transformer02`?this.turnedOn?e`<obi-transformer-02-on
+              usecsscolor
+              slot="icon"
+            ></obi-transformer-02-on>
+            <obi-transformer-02-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-transformer-02-on>`:e`<obi-transformer-02-off
+              usecsscolor
+              slot="icon"
+            ></obi-transformer-02-off>
+            <obi-transformer-02-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-transformer-02-off>`:this.turnedOn?e`<obi-transformer-01-on
+              usecsscolor
+              slot="icon"
+            ></obi-transformer-01-on>
+            <obi-transformer-01-on
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-transformer-01-on>`:e`<obi-transformer-01-off
+              usecsscolor
+              slot="icon"
+            ></obi-transformer-01-off>
+            <obi-transformer-01-off
+              usecsscolor
+              slot="icon-silhouette"
+            ></obi-transformer-01-off>`}};i([n({type:String})],o.prototype,`alternativeIcon`,void 0),o=i([r(`obc-transformer`)],o);export{o as ObcTransformer,a as TransformerAlternativeIcon};
